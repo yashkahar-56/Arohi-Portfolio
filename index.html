@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arohi Pujara | Graphic Designer and Video Editor</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Flower shapes, reused everywhere with <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <ellipse id="p" cx="50" cy="24" rx="15" ry="24"/>
+    <symbol id="cosmos" viewBox="0 0 100 100"><g fill="currentColor"><use href="#p"/><use href="#p" transform="rotate(45 50 50)"/><use href="#p" transform="rotate(90 50 50)"/><use href="#p" transform="rotate(135 50 50)"/><use href="#p" transform="rotate(180 50 50)"/><use href="#p" transform="rotate(225 50 50)"/><use href="#p" transform="rotate(270 50 50)"/><use href="#p" transform="rotate(315 50 50)"/></g><circle cx="50" cy="50" r="13" fill="#f7b32b"/></symbol>
+    <symbol id="blossom" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="24" r="23"/><circle cx="75" cy="42" r="23"/><circle cx="65" cy="71" r="23"/><circle cx="35" cy="71" r="23"/><circle cx="25" cy="42" r="23"/></g><circle cx="50" cy="50" r="12" fill="#fff6d6"/></symbol>
+  </defs>
+</svg>
+
+<div id="veil" aria-hidden="true">
+  <svg class="v1"><use href="#blossom"/></svg><svg class="v2"><use href="#cosmos"/></svg><svg class="v3"><use href="#blossom"/></svg>
+  <p>Arohi</p>
+</div>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<nav>
+  <a class="logo" href="#home">Arohi ✿</a>
+  <div><a href="#reel">Reel</a><a href="#work">Work</a><a href="#about">About</a><a href="#hello">Say hi</a></div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-text">
+    <p class="script">hello, I'm</p>
+    <h1><span>Arohi</span> <span>Pujara</span></h1>
+    <p class="role">Graphic Designer <i>✿</i> Video Editor</p>
+    <p class="line">Where imagination takes shape.</p>
+    <div class="btns"><a class="btn fill" href="#reel">Watch my reel</a><a class="btn" href="#hello">Say hello</a></div>
+  </div>
+
+  <div class="poster-wrap">
+    <figure class="poster" id="poster">
+      <i class="tape"></i>
+      <img src="arohi.jpg" alt="Illustrated poster of Arohi Pujara in a pink dress surrounded by design software panels" width="1080" height="1080">
+    </figure>
+    <svg class="fl f1" data-depth="30"><use href="#cosmos"/></svg>
+    <svg class="fl f2" data-depth="-22"><use href="#blossom"/></svg>
+    <svg class="fl f3" data-depth="42"><use href="#blossom"/></svg>
+    <svg class="fl f4" data-depth="-34"><use href="#cosmos"/></svg>
+  </div>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div id="ribbon">Motion graphics ✿ Festival creatives ✿ Social media ✿ Reels ✿ Posters ✿&nbsp;</div></div>
+
+<section id="reel" class="reel">
+  <p class="script">press play</p>
+  <h2>The showreel</h2>
+  <div class="arch" id="arch">
+    <button class="shot" data-title="Showreel" type="button">
+      <video src="showreel.mp4" poster="showreel.jpg" muted loop playsinline preload="none"></video>
+      <span class="play">▶ Play with sound</span>
+    </button>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <p class="script">freshly picked</p>
+  <h2>My garden of edits</h2>
+  <div class="garden">
+    <button class="card a shot reveal" data-title="Dupatta Wali" type="button"><video src="dupatta.mp4" poster="dupatta.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Dupatta Wali</b>Reel edit</span></button>
+    <button class="card b shot reveal" data-title="Cosmos collage" type="button"><video src="bloom.mp4" poster="bloom.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Cosmos collage</b>Motion collage</span></button>
+    <button class="card c shot reveal" data-title="Sunflower story" type="button"><video src="sunflower.mp4" poster="sunflower.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Sunflower story</b>Illustrated animation</span></button>
+    <button class="card tall d shot reveal" data-title="Words in motion" type="button"><video src="words.mp4" poster="words.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Words in motion</b>Kinetic typography</span></button>
+    <button class="card e shot reveal" data-title="Daydream" type="button"><video src="dream.mp4" poster="dream.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Daydream</b>Visual effects</span></button>
+    <button class="card f shot reveal" data-title="Festive frames" type="button"><video src="festive.mp4" poster="festive.jpg" muted loop playsinline preload="none"></video><span class="cap"><b>Festive frames</b>Lyric motion graphics</span></button>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wheel reveal" aria-label="Tools: Photoshop, Premiere Pro, After Effects, Illustrator, InDesign, Lightroom">
+    <div class="petals">
+      <span style="--i:0">Ps</span><span style="--i:1">Pr</span><span style="--i:2">Ae</span><span style="--i:3">Ai</span><span style="--i:4">Id</span><span style="--i:5">Lr</span>
+    </div>
+    <b>my<br>tools</b>
+  </div>
+  <div class="reveal">
+    <p class="script">a little about me</p>
+    <h2>Creative chaos, neatly edited</h2>
+    <p>I design graphics and edit videos. Flowers, collage, type that moves and festive colour are some of my favourite things to play with.</p>
+    <ul class="stats">
+      <li><b data-count="1" data-suffix="M">1M</b>views on top reel</li>
+      <li><b data-count="714" data-suffix="K">714K</b>views</li>
+      <li><b data-count="262" data-suffix="K">262K</b>views</li>
+    </ul>
+  </div>
+</section>
+
+<footer id="hello">
+  <svg class="fl g1"><use href="#cosmos"/></svg><svg class="fl g2"><use href="#blossom"/></svg>
+  <p class="script">let's make something pretty</p>
+  <h2>Say hello</h2>
+  <div class="btns">
+    <a class="btn fill" href="https://www.instagram.com/arohi_pujara" target="_blank" rel="noopener">DM on Instagram</a>
+    <a class="btn" href="https://www.behance.net/arohipujara" target="_blank" rel="noopener">See my Behance</a>
+  </div>
+  <small>© 2026 Arohi Pujara</small>
+</footer>
+
+<dialog id="box">
+  <button id="close" type="button" aria-label="Close video">✕</button>
+  <p id="boxTitle"></p>
+  <video id="boxVideo" controls playsinline></video>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
